@@ -36,8 +36,8 @@ A sharded in-memory key-value store in C++20 with a consistent-hashing proxy and
 ### Via Docker (recommended)
 
 ```bash
-git clone https://github.com/dnmohanty/distributed-kv.git
-cd distributed-kv
+git clone https://github.com/dnmohanty/sharded-kv.git
+cd sharded-kv
 docker compose up --build
 ```
 
